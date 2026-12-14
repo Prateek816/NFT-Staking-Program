@@ -10,3 +10,4 @@ pub const STAKED_KEY: &str = "staked";
 pub const STAKED_AT_KEY: &str = "staked_at";
 pub const LAST_CLAIMED_KEY: &str = "last_claimed_at";
 pub const TOTAL_STAKED_KEY: &str = "total_staked";
+pub const SECONDS_PER_DAY: i64 = 86_400;

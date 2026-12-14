@@ -36,5 +36,13 @@ pub mod nft_staking {
     pub fn stake(ctx: Context<Stake>) -> Result<()> {
         instructions::stake::stake_handler(ctx)
     }
-    
+    pub fn claim_rewards(ctx: Context<ClaimRewards>) -> Result<()> {
+        instructions::claim_rewards::claim_rewards_handler(ctx)
+    }
+    pub fn unstake(ctx: Context<Unstake>) -> Result<()> {
+        instructions::unstake::unstake_handler(ctx)
+    }
+    pub fn burn_staked_nft(ctx: Context<BurnStakedNft>) -> Result<()> {
+        instructions::burn_staked_nft::burn_staked_nft_handler(ctx)
+    }
 }

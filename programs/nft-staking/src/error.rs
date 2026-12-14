@@ -17,5 +17,13 @@ pub enum StakingError {
     InvalidAttribute,
     #[msg("Math overflow")]
     MathOverflow,
+    #[msg("Asset is not staked")]
+    NotStaked,
+    #[msg("Freeze period has not elapsed")]
+    FreezePeriodNotElapsed,
+    #[msg("Nothing to claim yet")]
+    NothingToClaim,
+    #[msg("Invalid timestamp")]
+    InvalidTimestamp,
 }
 
