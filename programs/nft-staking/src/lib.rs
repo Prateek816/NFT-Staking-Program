@@ -15,7 +15,13 @@ declare_id!("36sh6fAjsERSSdx89yv44M9CcLAPsHJoM3sYunNqBMAL");
 #[program]
 pub mod nft_staking {
     use super::*;
-
+    pub fn create_collection(
+        ctx: Context<CreateCollection>,
+        name: String,
+        uri: String,
+    ) -> Result<()> {
+        instructions::create_collection::create_collection_handler(ctx, name, uri)
+    }
     pub fn initialize_config(
         ctx: Context<InitializeConfig>,
         points_per_day: u64,
